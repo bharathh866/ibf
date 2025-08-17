@@ -1,0 +1,36 @@
+.hero-section {
+background: linear-gradient(135deg, #4439de, #7c46f3); 
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.hero-section h1 {
+  font-weight: 700;
+  font-size: 3rem;
+}
+
+.hero-section p {
+  font-size: 1.1rem;
+  color: #ddd;
+}
+
+.hero-section .btn-primary {
+  background-color: #ff4d6d;
+  border: none;
+}
+
+.hero-section .btn-outline-dark {
+  color: white;
+  border: 1px solid #fff;
+}
+
+.hero-section .btn-outline-dark:hover {
+  background-color: white;
+  color: #7209b7;
+  border-color: white;
+}
